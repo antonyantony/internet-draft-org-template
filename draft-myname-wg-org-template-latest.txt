@@ -5,7 +5,7 @@
 My Working Group                                                 M. Name
 Internet-Draft                                                 S. Author
 Intended status: Standards Track                                 Company
-Expires: 22 June 2025                                   19 December 2024
+Expires: 19 February 2027                                 18 August 2026
 
 
                       The full title of the draft
@@ -31,11 +31,11 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 22 June 2025.
+   This Internet-Draft will expire on 19 February 2027.
 
 Copyright Notice
 
-   Copyright (c) 2024 IETF Trust and the persons identified as the
+   Copyright (c) 2026 IETF Trust and the persons identified as the
    document authors.  All rights reserved.
 
    This document is subject to BCP 78 and the IETF Trust's Legal
@@ -53,9 +53,9 @@ Copyright Notice
 
 
 
-Name & Author             Expires 22 June 2025                  [Page 1]
+Name & Author           Expires 19 February 2027                [Page 1]
 
-Internet-Draft                 Short Title                 December 2024
+Internet-Draft                 Short Title                   August 2026
 
 
 Table of Contents
@@ -109,9 +109,9 @@ Authors' Addresses
 
 
 
-Name & Author             Expires 22 June 2025                  [Page 2]
+Name & Author           Expires 19 February 2027                [Page 2]
 
-Internet-Draft                 Short Title                 December 2024
+Internet-Draft                 Short Title                   August 2026
 
 
    Second Author
@@ -165,4 +165,4 @@ Internet-Draft                 Short Title                 December 2024
 
 
 
-Name & Author             Expires 22 June 2025                  [Page 3]
+Name & Author           Expires 19 February 2027                [Page 3]
