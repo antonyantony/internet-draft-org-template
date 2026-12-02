@@ -1,0 +1,25 @@
+#+TITLE: Internet-Draft Org Template Repository
+
+[[https://github.com/antonyantony/internet-draft-org-template/generate][Click here to create a new repository using the template]]
+
+Use this repository as a template if you want to start working on
+IETF Internet-Draft document,
+[[https://authors.ietf.org/en/content-guidelines-overview][IETF Author Guidelines]].
+
+Make sure to check "Include all branches", or you will need to enable
+GitHub Pages manually and Github Actions to generate html.
+
+Rename the file and [[../../edit/main/mydraft.org][edit the TITLE, and Author in the file]]
+
+After renaming, edit the [[../../edit/main/Makefile][Makefile replace mydraft.org]] with the new filename from above.
+
+The links below use the placeholders USERNAME, REPO_NAME and
+DRAFT_NAME. When the page is generated they are replaced with
+your GitHub user, repository and the draft name, so there is nothing to edit here.
+(On GitHub itself the links stay dead until the Pages site is built.)
+
+* Latest Copy
+The latest version of the draft in HTML format is at:
+- https://USERNAME.github.io/REPO_NAME/DRAFT_NAME-latest.html [Editor's Copy]
+- [[https://datatracker.ietf.org/doc/DRAFT_NAME/][Datatracker Page]]
+- https://author-tools.ietf.org/api/iddiff?doc_1=DRAFT_NAME&url_2=https://raw.githubusercontent.com/USERNAME/REPO_NAME/refs/heads/gh-pages/DRAFT_NAME-latest.txt[Diff with last submission]
